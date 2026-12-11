@@ -1,0 +1,26 @@
+{
+  "name": "distributed-disaster-relief-backend",
+  "version": "1.0.0",
+  "description": "ADBMS Micro-Project: Distributed Disaster Relief Resource Management Backend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "init-db": "node ../database/scripts/init_databases.js",
+    "test-db": "node ../database/scripts/test_connections.js",
+    "setup:admin": "node scripts/setup_initial_admin.js",
+    "reset:admin": "node scripts/reset_admin_for_test.js",
+    "reset:password": "node scripts/reset_admin_password.js",
+    "migrate:auth": "node ../database/scripts/apply_auth_migration.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5",
+    "uuid": "^11.0.3"
+  }
+}
+
